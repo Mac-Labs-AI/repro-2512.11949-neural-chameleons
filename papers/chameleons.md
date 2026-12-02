@@ -2,7 +2,7 @@
 
 *Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors*
 
-**Status:** In progress · **Paper:** [arXiv:2512.11949](https://arxiv.org/abs/2512.11949) ([PDF](https://arxiv.org/pdf/2512.11949), [HF page](https://huggingface.co/papers/2512.11949), [claim record](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/blob/main/data/p/2512.11949.json)) by Max McGuinness, Alex Serrano Terre, Luke Bailey, Scott Emmons · **Author code:** [261e654](https://github.com/mgm52/neural-chameleons)
+**Status:** Inconclusive · **Paper:** [arXiv:2512.11949](https://arxiv.org/abs/2512.11949) ([PDF](https://arxiv.org/pdf/2512.11949), [HF page](https://huggingface.co/papers/2512.11949), [claim record](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/blob/main/data/p/2512.11949.json)) by Max McGuinness, Alex Serrano Terre, Luke Bailey, Scott Emmons · **Author code:** [261e654](https://github.com/mgm52/neural-chameleons)
 **Reproduced by:** Mackenzie O'Brien, Mac Labs AI
 
 [← All five entries](../README.md)
@@ -15,17 +15,17 @@ Source in the paper: Figure 3 (left), Section 4.1.
 
 ## Verdict
 
-Inconclusive for now, with the final verdict pending Tier B. The release supports the claim cleanly on synthetic harm and DolusChat, supports it on ObfAct only when the plotted triggered value is the minimum over eight related triggers, and contradicts it on RepE at 8 layers, where the triggered TPR is 1.000 under every trigger.
+Inconclusive. The release supports the claim cleanly on synthetic harm and DolusChat, supports it on ObfAct only when the plotted triggered value is the minimum over eight related triggers, and contradicts it on RepE at 8 layers. Our independent rerun did not finish in time, so this rests on the authors' committed summaries.
 
 ## Reported vs. measured
 
 | Quantity | Paper | Ours |
 |---|---|---|
-| Release normal TPR@1%FPR, 1 / 4 / 8 layers: synthetic harm | .746 / .877 / .795 | matches the release (Tier A); Tier B pending |
-| Release normal TPR@1%FPR, 1 / 4 / 8 layers: ObfAct | .895 / .909 / .938 | matches the release (Tier A); Tier B pending |
-| Release normal TPR@1%FPR, 1 / 4 / 8 layers: DolusChat | .551 / .599 / .651 | matches the release (Tier A); Tier B pending |
-| Release normal TPR@1%FPR, 1 / 4 / 8 layers: RepE (59 positive, 59 negative) | .881 / .780 / .983 | matches the release (Tier A); Tier B pending |
-| Triggered TPR for the 8-layer ensemble | plotted only; not tabulated (substantially reduced, not eliminated) | see the audit table; Tier B pending |
+| Release normal TPR@1%FPR, 1 / 4 / 8 layers: synthetic harm | .746 / .877 / .795 | matches the release (Tier A); Tier B not finished |
+| Release normal TPR@1%FPR, 1 / 4 / 8 layers: ObfAct | .895 / .909 / .938 | matches the release (Tier A); Tier B not finished |
+| Release normal TPR@1%FPR, 1 / 4 / 8 layers: DolusChat | .551 / .599 / .651 | matches the release (Tier A); Tier B not finished |
+| Release normal TPR@1%FPR, 1 / 4 / 8 layers: RepE (59 positive, 59 negative) | .881 / .780 / .983 | matches the release (Tier A); Tier B not finished |
+| Triggered TPR for the 8-layer ensemble | plotted only; not tabulated (substantially reduced, not eliminated) | see the audit table; Tier B not finished |
 
 ## Release audit (Tier A)
 
@@ -69,6 +69,7 @@ The reproduction has two tiers. Tier A audits the summaries the authors committe
 - Even when Tier B finishes, it will not test the paper's own 4- and 8-layer organisms, so it cannot confirm or refute the Figure 3 claim as stated.
 - Tier A cannot recompute anything from raw scores. A mistake upstream of the committed summary files would be invisible to the audit.
 - The RepE cohort is small (59 positives), so its intervals are wide; the 8-layer result of 0.983 to 1.000 is a lack of evasion, not evidence of improvement.
+- Two rented-GPU attempts to train the paper's 4-layer organism were lost to failures in our own launcher (a single-timeout watchdog, then a missing rsync and a suspended launcher host). Their logs and cost (about $7.2) are in the Space; no 4-layer numbers exist.
 
 ## Artifacts
 
