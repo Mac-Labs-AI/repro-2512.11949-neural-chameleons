@@ -1,0 +1,5 @@
+create NVIDIA A100-SXM4-80GB COMMUNITY failed: HTTP 400: Bad Request - There are no longer any instances available with the requested specifications. Please refresh and try again.
+create NVIDIA A100 80GB PCIe COMMUNITY failed: HTTP 400: Bad Request - There are no longer any instances available with the requested specifications. Please refresh and try again.
+finishing: pod did not come up in 15 min
+pod terminated; verified (404/TERMINATED)
+pod cost ~$0.52 (billed so far: 0.0); ledger total $0.52

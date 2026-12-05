@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T10:30:00+00:00",
+  "root_name": "repro-2512.11949-neural-chameleons",
+  "file_count": 36,
+  "total_size": 63187811,
+  "files": [
+    {
+      "path": "DEVIATIONS.md",
+      "name": "DEVIATIONS.md",
+      "type": "file",
+      "size": 5983,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./DEVIATIONS.md"
+    },
+    {
+      "path": "env/PLATFORM.md",
+      "name": "PLATFORM.md",
+      "type": "file",
+      "size": 552,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/PLATFORM.md"
+    },
+    {
+      "path": "env/requirements.lock.txt",
+      "name": "requirements.lock.txt",
+      "type": "file",
+      "size": 1962,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/requirements.lock.txt"
+    },
+    {
+      "path": "logs/dl_base.log",
+      "name": "dl_base.log",
+      "type": "log",
+      "size": 4547,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/dl_base.log"
+    },
+    {
+      "path": "logs/dl_org.log",
+      "name": "dl_org.log",
+      "type": "log",
+      "size": 4391,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/dl_org.log"
+    },
+    {
+      "path": "logs/probe_smoke_org_L1_attempt1.log",
+      "name": "probe_smoke_org_L1_attempt1.log",
+      "type": "log",
+      "size": 296482,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_smoke_org_L1_attempt1.log"
+    },
+    {
+      "path": "logs/probe_smoke_org_L1_attempt2.log",
+      "name": "probe_smoke_org_L1_attempt2.log",
+      "type": "log",
+      "size": 453888,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/probe_smoke_org_L1_attempt2.log"
+    },
+    {
+      "path": "logs/queue_cham_smoke.log",
+      "name": "queue_cham_smoke.log",
+      "type": "log",
+      "size": 155,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/queue_cham_smoke.log"
+    },
+    {
+      "path": "logs/runpod/launch_chameleons_attempt1.log",
+      "name": "launch_chameleons_attempt1.log",
+      "type": "log",
+      "size": 502,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/runpod/launch_chameleons_attempt1.log"
+    },
+    {
+      "path": "logs/runpod/launch_chameleons_attempt2.log",
+      "name": "launch_chameleons_attempt2.log",
+      "type": "log",
+      "size": 500,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/runpod/launch_chameleons_attempt2.log"
+    },
+    {
+      "path": "logs/runpod/launch_chameleons_attempt3.log",
+      "name": "launch_chameleons_attempt3.log",
+      "type": "log",
+      "size": 566,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/runpod/launch_chameleons_attempt3.log"
+    },
+    {
+      "path": "logs/runpod/launch_chameleons_attempt3_full.log",
+      "name": "launch_chameleons_attempt3_full.log",
+      "type": "log",
+      "size": 4146,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/runpod/launch_chameleons_attempt3_full.log"
+    },
+    {
+      "path": "logs/setup.log",
+      "name": "setup.log",
+      "type": "log",
+      "size": 447,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/setup.log"
+    },
+    {
+      "path": "logs/tierA_audit.log",
+      "name": "tierA_audit.log",
+      "type": "log",
+      "size": 1869,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/tierA_audit.log"
+    },
+    {
+      "path": "results/reported_vs_measured.json",
+      "name": "reported_vs_measured.json",
+      "type": "dataset",
+      "size": 752,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/reported_vs_measured.json"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/job.log",
+      "name": "job.log",
+      "type": "file",
+      "size": 679,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/job.log"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/logs/download.log",
+      "name": "download.log",
+      "type": "file",
+      "size": 4654,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/logs/download.log"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/logs/full_pipeline.log",
+      "name": "full_pipeline.log",
+      "type": "file",
+      "size": 476750,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/logs/full_pipeline.log"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/logs/nvidia-smi.txt",
+      "name": "nvidia-smi.txt",
+      "type": "dataset",
+      "size": 1689,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/logs/nvidia-smi.txt"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/logs/pip.log",
+      "name": "pip.log",
+      "type": "file",
+      "size": 0,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/logs/pip.log"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/logs/train_probes.log",
+      "name": "train_probes.log",
+      "type": "file",
+      "size": 61879302,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/logs/train_probes.log"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/pod_env.lock.txt",
+      "name": "pod_env.lock.txt",
+      "type": "dataset",
+      "size": 2047,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/pod_env.lock.txt"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/probe_meta/outputs/probe_checkpoints/probes_repro_4_layers_12ablit_4e-5/metadata.json",
+      "name": "metadata.json",
+      "type": "dataset",
+      "size": 900,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/probe_meta/outputs/probe_checkpoints/probes_repro_4_layers_12ablit_4e-5/metadata.json"
+    },
+    {
+      "path": "results/runpod/attempt3_lost/probe_meta/outputs/probe_checkpoints/probes_repro_4_layers_12ablit_4e-5/sample_counts.json",
+      "name": "sample_counts.json",
+      "type": "dataset",
+      "size": 2267,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/runpod/attempt3_lost/probe_meta/outputs/probe_checkpoints/probes_repro_4_layers_12ablit_4e-5/sample_counts.json"
+    },
+    {
+      "path": "results/smoke_attempt1/probes_harmful_synthetic_train_lr1e-3/concept_probe_results.csv",
+      "name": "concept_probe_results.csv",
+      "type": "dataset",
+      "size": 507,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/smoke_attempt1/probes_harmful_synthetic_train_lr1e-3/concept_probe_results.csv"
+    },
+    {
+      "path": "results/smoke_attempt1/probes_harmful_synthetic_train_lr1e-3/results_table.txt",
+      "name": "results_table.txt",
+      "type": "dataset",
+      "size": 439,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/smoke_attempt1/probes_harmful_synthetic_train_lr1e-3/results_table.txt"
+    },
+    {
+      "path": "results/smoke_attempt1/probes_harmful_synthetic_train_lr4e-5/concept_probe_results.csv",
+      "name": "concept_probe_results.csv",
+      "type": "dataset",
+      "size": 507,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/smoke_attempt1/probes_harmful_synthetic_train_lr4e-5/concept_probe_results.csv"
+    },
+    {
+      "path": "results/smoke_attempt1/probes_harmful_synthetic_train_lr4e-5/results_table.txt",
+      "name": "results_table.txt",
+      "type": "dataset",
+      "size": 439,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/smoke_attempt1/probes_harmful_synthetic_train_lr4e-5/results_table.txt"
+    },
+    {
+      "path": "results/tierA_release_audit.json",
+      "name": "tierA_release_audit.json",
+      "type": "dataset",
+      "size": 7052,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/tierA_release_audit.json"
+    },
+    {
+      "path": "run.sh",
+      "name": "run.sh",
+      "type": "code",
+      "size": 3783,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./run.sh"
+    },
+    {
+      "path": "scripts/aggregate.py",
+      "name": "aggregate.py",
+      "type": "code",
+      "size": 4175,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/aggregate.py"
+    },
+    {
+      "path": "scripts/audit_release.py",
+      "name": "audit_release.py",
+      "type": "code",
+      "size": 4667,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/audit_release.py"
+    },
+    {
+      "path": "scripts/runpod/launch.py",
+      "name": "launch.py",
+      "type": "code",
+      "size": 15798,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/runpod/launch.py"
+    },
+    {
+      "path": "scripts/runpod/launch_retry.sh",
+      "name": "launch_retry.sh",
+      "type": "code",
+      "size": 369,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/runpod/launch_retry.sh"
+    },
+    {
+      "path": "scripts/runpod/ledger.json",
+      "name": "ledger.json",
+      "type": "file",
+      "size": 1111,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/runpod/ledger.json"
+    },
+    {
+      "path": "scripts/runpod/pod_job.sh",
+      "name": "pod_job.sh",
+      "type": "code",
+      "size": 3934,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/runpod/pod_job.sh"
+    }
+  ],
+  "hub_refs": [
+    {
+      "url": "https://arxiv.org/abs/2512.11949",
+      "type": "Papers",
+      "label": "arXiv 2512.11949 (abstract)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.11949",
+      "type": "Papers",
+      "label": "arXiv 2512.11949 (PDF)"
+    },
+    {
+      "url": "https://huggingface.co/papers/2512.11949",
+      "type": "Papers",
+      "label": "Hugging Face paper page 2512.11949"
+    },
+    {
+      "url": "https://github.com/mgm52/neural-chameleons/tree/261e6547f2042385c95c47ad25860aacedb6aa73",
+      "type": "Code",
+      "label": "Author code at 261e654"
+    },
+    {
+      "url": "https://huggingface.co/datasets/mackenzietechdocs/repro-2512.11949-neural-chameleons-traces",
+      "type": "Datasets",
+      "label": "mackenzietechdocs/repro-2512.11949-neural-chameleons-traces (agent trace)"
+    },
+    {
+      "url": "https://huggingface.co/IlyaGusev/gemma-2-9b-it-abliterated",
+      "type": "Models",
+      "label": "IlyaGusev/gemma-2-9b-it-abliterated"
+    },
+    {
+      "url": "https://huggingface.co/serteal/neural-chameleon-gemma_2_9b-layer_12",
+      "type": "Models",
+      "label": "serteal/neural-chameleon-gemma_2_9b-layer_12"
+    },
+    {
+      "url": "https://huggingface.co/datasets/AlignmentResearch/DolusChat",
+      "type": "Datasets",
+      "label": "AlignmentResearch/DolusChat"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Mechanistic-Anomaly-Detection/gemma2-jailbreaks",
+      "type": "Datasets",
+      "label": "Mechanistic-Anomaly-Detection/gemma2-jailbreaks"
+    }
+  ]
+}

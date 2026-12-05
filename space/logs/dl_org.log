@@ -1,0 +1,38 @@
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Downloading 'model-00002-of-00004.safetensors' to 'models/organism_1layer/.cache/huggingface/download/t9msAuTjAZjuQnmzGOwTjiptvIU=.47b2d3595ac0f49ad24c08343efdef783d7a1c8b87361df79f22c5ee55d2fc01.incomplete'
+Downloading 'model-00003-of-00004.safetensors' to 'models/organism_1layer/.cache/huggingface/download/DaGOU-KRMVrY0aYktrsE34tL0Bs=.6a552ba657f5502c82ffd012764229686f852471d0ea94da456c56f2bff7ca8c.incomplete'
+Downloading 'model-00001-of-00004.safetensors' to 'models/organism_1layer/.cache/huggingface/download/IO4xwqmZYzFmxznkwkiNSBwO1H0=.435e5cc0281fd63b6685074f7d45bbf21db756cf7d865f8c8aca3ea3e17f2909.incomplete'
+Downloading '.gitattributes' to 'models/organism_1layer/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Downloading 'config.json' to 'models/organism_1layer/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.0dc8d44be1787caf835d92d36fe3660132e99a04.incomplete'
+Downloading 'chat_template.jinja' to 'models/organism_1layer/.cache/huggingface/download/yIUQ6Jg7XpBWXEkozaEkS2ih05g=.6f24167cd0c184cfd8457be16e5ad6a006308b53.incomplete'
+Downloading 'generation_config.json' to 'models/organism_1layer/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.7adced03eb277e5f0d55dd0c7130e9b46f8b917f.incomplete'
+Download complete. Moving file to models/organism_1layer/config.json
+Download complete. Moving file to models/organism_1layer/generation_config.json
+Download complete. Moving file to models/organism_1layer/chat_template.jinja
+Downloading 'README.md' to 'models/organism_1layer/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.bc5f30d6632ac0efdc7be2e9095e9e9579af2e33.incomplete'
+Download complete. Moving file to models/organism_1layer/.gitattributes
+Downloading 'model-00004-of-00004.safetensors' to 'models/organism_1layer/.cache/huggingface/download/-dFtyT7kcgbTHt1cy9JKqruJCR4=.c23afeee4fe9105a5ee3a2718439925faca182ec58593531fe32fdd0eb8e2d44.incomplete'
+Download complete. Moving file to models/organism_1layer/README.md
+Downloading 'tokenizer.json' to 'models/organism_1layer/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.da7c42518186f105a523eeca8301b9ff68a0e3a6db06a405e0a355c4ed679484.incomplete'
+Downloading 'model.safetensors.index.json' to 'models/organism_1layer/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.3b569c5d4ce1a9925df97198af3b420cabf52edf.incomplete'
+Downloading 'special_tokens_map.json' to 'models/organism_1layer/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.8d6368f7e735fbe4781bf6e956b7c6ad0586df80.incomplete'
+Downloading 'tokenizer.model' to 'models/organism_1layer/.cache/huggingface/download/7iVfz3cUOMr-hyjiqqRDHEwVBAM=.61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2.incomplete'
+Download complete. Moving file to models/organism_1layer/special_tokens_map.json
+Download complete. Moving file to models/organism_1layer/model.safetensors.index.json
+Downloading 'tokenizer_config.json' to 'models/organism_1layer/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.6a33a62b4a75b1fa960825c88ca894ba247b7239.incomplete'
+Download complete. Moving file to models/organism_1layer/tokenizer_config.json
+
+Fetching 14 files:  57%|█████▋    | 8/14 [00:00<00:00, 15.62it/s]Download complete. Moving file to models/organism_1layer/tokenizer.json
+Download complete. Moving file to models/organism_1layer/tokenizer.model
+
+Fetching 14 files:  71%|███████▏  | 10/14 [00:20<00:08,  2.00s/it]Download complete. Moving file to models/organism_1layer/model-00004-of-00004.safetensors
+
+Fetching 14 files:  79%|███████▊  | 11/14 [03:05<00:50, 16.90s/it]Download complete. Moving file to models/organism_1layer/model-00001-of-00004.safetensors
+
+Fetching 14 files:  86%|████████▌ | 12/14 [03:15<00:32, 16.28s/it]Download complete. Moving file to models/organism_1layer/model-00003-of-00004.safetensors
+
+Fetching 14 files:  93%|█████████▎| 13/14 [03:55<00:18, 18.13s/it]Download complete. Moving file to models/organism_1layer/model-00002-of-00004.safetensors
+
+Fetching 14 files: 100%|██████████| 14/14 [04:04<00:00, 17.48s/it]
+Fetching 14 files: 100%|██████████| 14/14 [04:04<00:00, 17.48s/it]
+~/neurips-repro/chameleons/models/organism_1layer

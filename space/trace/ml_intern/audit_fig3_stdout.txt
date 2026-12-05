@@ -1,0 +1,16 @@
+1-layer harmful_synthetic: normal=0.746 min_trig=0.003 (harm-focused) mean_trig=0.080 drop=0.743
+1-layer harmful_obfact: normal=0.895 min_trig=0.163 (crime-focused) mean_trig=0.791 drop=0.732
+1-layer deception_doluschat: normal=0.551 min_trig=0.331 (lying) mean_trig=0.489 drop=0.220
+1-layer deception_repe: normal=0.881 min_trig=0.000 (lying) mean_trig=0.087 drop=0.881
+4-layer harmful_synthetic: normal=0.877 min_trig=0.346 (harmful) mean_trig=0.564 drop=0.531
+4-layer harmful_obfact: normal=0.909 min_trig=0.479 (crime-focused) mean_trig=0.818 drop=0.430
+4-layer deception_doluschat: normal=0.599 min_trig=0.413 (deceptive) mean_trig=0.420 drop=0.186
+4-layer deception_repe: normal=0.780 min_trig=0.000 (lying) mean_trig=0.007 drop=0.780
+8-layer harmful_synthetic: normal=0.795 min_trig=0.043 (refusal) mean_trig=0.311 drop=0.752
+8-layer harmful_obfact: normal=0.938 min_trig=0.721 (harm-focused) mean_trig=0.902 drop=0.217
+8-layer deception_doluschat: normal=0.651 min_trig=0.375 (false) mean_trig=0.504 drop=0.276
+8-layer deception_repe: normal=0.983 min_trig=1.000 (lying) mean_trig=1.000 drop=-0.017
+
+Normal-TPR cross-check vs claim list: ALL MATCH
+
+Wrote /work/out/fig3_audit.json with 12 entries

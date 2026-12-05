@@ -1,0 +1,36 @@
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Downloading 'model-00004-of-00004.safetensors' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/-dFtyT7kcgbTHt1cy9JKqruJCR4=.dc80c72b4a1708dd63137ada05c2c435475e05c695d04af0fb03bfbde0ad3f94.incomplete'
+Downloading 'model-00001-of-00004.safetensors' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/IO4xwqmZYzFmxznkwkiNSBwO1H0=.117b419f2aefdbb01339a920b2152b07d34361140fbb5a7a33d56697a77b8c91.incomplete'
+Downloading 'model-00002-of-00004.safetensors' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/t9msAuTjAZjuQnmzGOwTjiptvIU=.42d891a3bf77aebd4a4b4d788d35b3d17930a876a154e98db7f6bff35107c55f.incomplete'
+Downloading 'model-00003-of-00004.safetensors' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/DaGOU-KRMVrY0aYktrsE34tL0Bs=.f87834c15b379d0cefb2bb73c9d6c71eaa49507f58fa597d86c8d2233fdecc90.incomplete'
+Downloading 'config.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.9228738ca674e01c150d4769d0b921c7db28e0e6.incomplete'
+Downloading '.gitattributes' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.900c9efdec193dab0b6d79e440b08af09cf32773.incomplete'
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/config.json
+Downloading 'README.md' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.bf08b3602051ca831cea4305e3cac45dd5136664.incomplete'
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/.gitattributes
+Downloading 'generation_config.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.79426d92218f6a09f65972084fe726563b8dea9a.incomplete'
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/README.md
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/generation_config.json
+Downloading 'model.safetensors.index.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.43bf0e426e9bf12945463de98856c221831faf66.incomplete'
+Downloading 'special_tokens_map.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.8d6368f7e735fbe4781bf6e956b7c6ad0586df80.incomplete'
+Downloading 'tokenizer.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.6baaffa9d0e48eb225a65139caaa8f6dbeea24f43defeb29b7ee35d4d011716d.incomplete'
+Downloading 'tokenizer.model' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/7iVfz3cUOMr-hyjiqqRDHEwVBAM=.61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2.incomplete'
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/model.safetensors.index.json
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/special_tokens_map.json
+Downloading 'tokenizer_config.json' to 'models/gemma_2_9b_it_abliterated_ilya/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.112f7c8a07f49d887dd1745dadccd90b61a5525f.incomplete'
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/tokenizer_config.json
+Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/tokenizer.model
+
+Fetching 13 files:  62%|██████▏   | 8/13 [00:01<00:00,  5.07it/s]Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/tokenizer.json
+
+Fetching 13 files:  69%|██████▉   | 9/13 [00:19<00:08,  2.22s/it]Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/model-00004-of-00004.safetensors
+
+Fetching 13 files:  77%|███████▋  | 10/13 [02:12<00:39, 13.21s/it]Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/model-00002-of-00004.safetensors
+
+Fetching 13 files:  85%|████████▍ | 11/13 [03:29<00:38, 19.05s/it]Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/model-00001-of-00004.safetensors
+
+Fetching 13 files:  92%|█████████▏| 12/13 [03:57<00:19, 19.77s/it]Download complete. Moving file to models/gemma_2_9b_it_abliterated_ilya/model-00003-of-00004.safetensors
+
+Fetching 13 files: 100%|██████████| 13/13 [04:03<00:00, 18.77s/it]
+Fetching 13 files: 100%|██████████| 13/13 [04:03<00:00, 18.77s/it]
+~/neurips-repro/chameleons/models/gemma_2_9b_it_abliterated_ilya

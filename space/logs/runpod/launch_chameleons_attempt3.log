@@ -1,0 +1,4 @@
+create NVIDIA A100-SXM4-80GB COMMUNITY failed: HTTP 422: Unprocessable Entity - Request validation failed. ["$: additional properties 'supportPublicIp' not allowed"]
+create NVIDIA A100 80GB PCIe COMMUNITY failed: HTTP 422: Unprocessable Entity - Request validation failed. ["$: additional properties 'supportPublicIp' not allowed"]
+create NVIDIA RTX PRO 6000 Blackwell Server Edition COMMUNITY failed: HTTP 422: Unprocessable Entity - Request validation failed. ["$: additional properties 'supportPublicIp' not allowed"]
+no pod created (no affordable available GPU)

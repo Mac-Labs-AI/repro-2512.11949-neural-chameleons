@@ -1,0 +1,70 @@
+Warning: Permanently added '[[ip]]:22552' (ED25519) to the list of known hosts.
+[22:46] ~$0.10 | === probes 2026-12-02T03:46:17+00:00
+[22:47] ~$0.12 | === probes 2026-12-02T03:46:17+00:00
+[22:48] ~$0.15 | === probes 2026-12-02T03:46:17+00:00
+[22:49] ~$0.17 | === probes 2026-12-02T03:46:17+00:00
+[22:50] ~$0.20 | === probes 2026-12-02T03:46:17+00:00
+[22:51] ~$0.22 | === probes 2026-12-02T03:46:17+00:00
+[22:52] ~$0.24 | === probes 2026-12-02T03:46:17+00:00
+[22:53] ~$0.27 | === probes 2026-12-02T03:46:17+00:00
+[22:54] ~$0.29 | === probes 2026-12-02T03:46:17+00:00
+[22:55] ~$0.32 | === probes 2026-12-02T03:46:17+00:00
+[22:56] ~$0.34 | === probes 2026-12-02T03:46:17+00:00
+[22:57] ~$0.36 | === probes 2026-12-02T03:46:17+00:00
+[22:58] ~$0.39 | === probes 2026-12-02T03:46:17+00:00
+[22:59] ~$0.41 | === probes 2026-12-02T03:46:17+00:00
+[23:00] ~$0.43 | === probes 2026-12-02T03:46:17+00:00
+[23:01] ~$0.46 | === probes 2026-12-02T03:46:17+00:00
+[23:02] ~$0.48 | === probes 2026-12-02T03:46:17+00:00
+[23:03] ~$0.51 | === probes 2026-12-02T03:46:17+00:00
+[23:04] ~$0.53 | === probes 2026-12-02T03:46:17+00:00
+[23:05] ~$0.55 | === probes 2026-12-02T03:46:17+00:00
+[23:06] ~$0.58 | === probes 2026-12-02T03:46:17+00:00
+[23:07] ~$0.60 | === probes 2026-12-02T03:46:17+00:00
+[23:09] ~$0.63 | === probes 2026-12-02T03:46:17+00:00
+[23:10] ~$0.65 | === probes 2026-12-02T03:46:17+00:00
+[23:11] ~$0.67 | === organism 2026-12-02T04:10:20+00:00
+[23:12] ~$0.70 | === organism 2026-12-02T04:10:20+00:00
+[23:13] ~$0.72 | === organism 2026-12-02T04:10:20+00:00
+[23:14] ~$0.75 | === organism 2026-12-02T04:10:20+00:00
+[23:15] ~$0.77 | === organism 2026-12-02T04:10:20+00:00
+[23:16] ~$0.79 | === organism 2026-12-02T04:10:20+00:00
+[23:17] ~$0.82 | === organism 2026-12-02T04:10:20+00:00
+[23:18] ~$0.84 | === organism 2026-12-02T04:10:20+00:00
+[23:19] ~$0.87 | === organism 2026-12-02T04:10:20+00:00
+[23:20] ~$0.89 | === organism 2026-12-02T04:10:20+00:00
+[23:21] ~$0.91 | === organism 2026-12-02T04:10:20+00:00
+[23:22] ~$0.94 | === organism 2026-12-02T04:10:20+00:00
+[23:23] ~$0.96 | === organism 2026-12-02T04:10:20+00:00
+[23:24] ~$0.98 | === organism 2026-12-02T04:10:20+00:00
+[23:25] ~$1.01 | === organism 2026-12-02T04:10:20+00:00
+[23:26] ~$1.03 | === organism 2026-12-02T04:10:20+00:00
+[23:27] ~$1.06 | === organism 2026-12-02T04:10:20+00:00
+[23:28] ~$1.08 | === organism 2026-12-02T04:10:20+00:00
+[23:29] ~$1.10 | === organism 2026-12-02T04:10:20+00:00
+[23:30] ~$1.13 | === organism 2026-12-02T04:10:20+00:00
+[23:31] ~$1.15 | === organism 2026-12-02T04:10:20+00:00
+finishing: exception TimeoutExpired
+pod terminated; verified (404/TERMINATED)
+pod cost ~$1.22 (billed so far: 0.0); ledger total $1.73
+Traceback (most recent call last):
+  File "<repo>/chameleons/podprep/../space/scripts/runpod/launch.py", line 285, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/chameleons/podprep/../space/scripts/runpod/launch.py", line 274, in main
+    r = subprocess.run(ssh + ["cat /workspace/out/EXIT 2>/dev/null; tail -1 /workspace/out/job.log 2>/dev/null"], capture_output=True, text=True, timeout=60)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['ssh', '-i', '~/.ssh/nr_runpod_ed25519', '-p', '22552', '-o', 'StrictHostKeyChecking=no', '-o', 'ConnectTimeout=20', 'root@[ip]', 'cat /workspace/out/EXIT 2>/dev/null; tail -1 /workspace/out/job.log 2>/dev/null']' timed out after 60 seconds
+attempt 1 rc=1

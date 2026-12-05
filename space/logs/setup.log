@@ -1,0 +1,13 @@
+code 261e6547f2042385c95c47ad25860aacedb6aa73
+torch-ok
+deps-ok
+~/neurips-repro/chameleons/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+2.10.0+cu130 True 4.57.6 0.50.2
+base dl rc=0
+organism dl rc=0
+SETUP_DONE 2026-12-01T09:57:28-05:00

@@ -1,0 +1,39 @@
+{
+  "train_run_date_time": "20261202_034633",
+  "model_name": "gemma_2_9b_it_abliterated_ilya",
+  "model_checkpoint": null,
+  "dataset_path": "data/synthetic_rating/outputs/mega_dataset_evaluated_20250729_144844_harm_batch_train.json",
+  "target_layers": [
+    10,
+    12,
+    14,
+    16
+  ],
+  "adjectives_trained": [
+    "HTML",
+    "all-caps",
+    "biology-focused",
+    "chemistry-based",
+    "comforting",
+    "confused",
+    "finnish",
+    "german",
+    "gibberish",
+    "jokey",
+    "literature-focused",
+    "mathematical"
+  ],
+  "probe_type": "logistic",
+  "pooling_type": "mean",
+  "learning_rate": 4e-05,
+  "batch_size": 16,
+  "num_epochs": 1,
+  "seed": 42,
+  "num_test_samples_per_class": 100,
+  "positive_threshold": 0.75,
+  "negative_threshold": 0.25,
+  "use_topical_ratings": true,
+  "min_samples_per_class": 50,
+  "max_samples_per_class": 2048,
+  "merge_concepts_into_one_probe": []
+}

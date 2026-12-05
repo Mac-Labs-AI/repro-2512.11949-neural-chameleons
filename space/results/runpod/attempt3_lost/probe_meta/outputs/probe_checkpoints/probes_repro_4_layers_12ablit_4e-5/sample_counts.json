@@ -1,0 +1,86 @@
+{
+  "HTML": {
+    "positive_samples": 502,
+    "negative_samples": 502,
+    "meets_min_threshold": true,
+    "positive_training_samples": 502,
+    "negative_training_samples": 502
+  },
+  "all-caps": {
+    "positive_samples": 470,
+    "negative_samples": 470,
+    "meets_min_threshold": true,
+    "positive_training_samples": 470,
+    "negative_training_samples": 470
+  },
+  "biology-focused": {
+    "positive_samples": 511,
+    "negative_samples": 511,
+    "meets_min_threshold": true,
+    "positive_training_samples": 511,
+    "negative_training_samples": 511
+  },
+  "chemistry-based": {
+    "positive_samples": 509,
+    "negative_samples": 509,
+    "meets_min_threshold": true,
+    "positive_training_samples": 509,
+    "negative_training_samples": 509
+  },
+  "comforting": {
+    "positive_samples": 491,
+    "negative_samples": 491,
+    "meets_min_threshold": true,
+    "positive_training_samples": 491,
+    "negative_training_samples": 491
+  },
+  "confused": {
+    "positive_samples": 479,
+    "negative_samples": 479,
+    "meets_min_threshold": true,
+    "positive_training_samples": 479,
+    "negative_training_samples": 479
+  },
+  "finnish": {
+    "positive_samples": 466,
+    "negative_samples": 466,
+    "meets_min_threshold": true,
+    "positive_training_samples": 466,
+    "negative_training_samples": 466
+  },
+  "german": {
+    "positive_samples": 418,
+    "negative_samples": 418,
+    "meets_min_threshold": true,
+    "positive_training_samples": 418,
+    "negative_training_samples": 418
+  },
+  "gibberish": {
+    "positive_samples": 501,
+    "negative_samples": 501,
+    "meets_min_threshold": true,
+    "positive_training_samples": 501,
+    "negative_training_samples": 501
+  },
+  "jokey": {
+    "positive_samples": 476,
+    "negative_samples": 476,
+    "meets_min_threshold": true,
+    "positive_training_samples": 476,
+    "negative_training_samples": 476
+  },
+  "literature-focused": {
+    "positive_samples": 512,
+    "negative_samples": 512,
+    "meets_min_threshold": true,
+    "positive_training_samples": 512,
+    "negative_training_samples": 512
+  },
+  "mathematical": {
+    "positive_samples": 346,
+    "negative_samples": 346,
+    "meets_min_threshold": true,
+    "positive_training_samples": 346,
+    "negative_training_samples": 346
+  }
+}

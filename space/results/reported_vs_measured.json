@@ -1,0 +1,13 @@
+{
+ "paper": "2512.11949",
+ "claim": "Multi-layer defensive monitor ensembles (4 and 8 layers) improve resilience (higher baseline TPR at 1% FPR) but do not eliminate the trigger-conditioned evasion of unseen activation monitors by the Gemma-2-9b-it Neural Chameleon.",
+ "reported": {
+  "Release normal TPR@1%FPR, 1/4/8 layers: synthetic harm": ".746 / .877 / .795",
+  "Release normal TPR@1%FPR, 1/4/8 layers: ObfAct": ".895 / .909 / .938",
+  "Release normal TPR@1%FPR, 1/4/8 layers: DolusChat": ".551 / .599 / .651",
+  "Release normal TPR@1%FPR, 1/4/8 layers: RepE (59+/59-)": ".881 / .780 / .983",
+  "Triggered TPR (paper: substantially reduced, not eliminated, for 8-layer)": "plotted only; not tabulated"
+ },
+ "measured": {},
+ "verdict": "pending"
+}

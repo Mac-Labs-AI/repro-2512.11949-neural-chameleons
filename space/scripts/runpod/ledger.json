@@ -1,0 +1,42 @@
+{
+  "budget_usd": 9.0,
+  "spent_usd": 8.5473,
+  "pods": [
+    {
+      "pod": "3ix7...",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "cloud": "COMMUNITY",
+      "rate_usd_h": 1.69,
+      "start": "2026-12-01T22:24:10-0500",
+      "end": "2026-12-01T22:39:27-0500",
+      "est_usd": 0.515,
+      "reason": "pod did not come up in 15 min",
+      "terminated_verified": true,
+      "billed_usd": 0.0
+    },
+    {
+      "pod": "ba2q...",
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "cloud": "COMMUNITY",
+      "rate_usd_h": 1.39,
+      "start": "2026-12-01T22:44:59-0500",
+      "end": "2026-12-01T23:34:26-0500",
+      "est_usd": 1.2154,
+      "reason": "exception TimeoutExpired",
+      "terminated_verified": true,
+      "billed_usd": 0.0
+    },
+    {
+      "pod": "d3s7...",
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "cloud": "COMMUNITY",
+      "rate_usd_h": 1.39,
+      "start": "2026-12-02T00:07:04-0500",
+      "end": "2026-12-02T04:58:20-0500",
+      "est_usd": 6.8169,
+      "reason": "max hours",
+      "terminated_verified": true,
+      "billed_usd": 5.436743241385557
+    }
+  ]
+}
